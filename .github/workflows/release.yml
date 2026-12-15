@@ -53,7 +53,7 @@ jobs:
       id-token: write
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
       - uses: actions/download-artifact@v8
         with:
           name: wincred-windows
