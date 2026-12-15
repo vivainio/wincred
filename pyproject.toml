@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wincred"
+version = "0.0.0"
+description = "Windows Credential Manager CLI and kernel keyring cache for WSL"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.scripts]
+wincred-wsl = "wincred:cli"
+
+[project.urls]
+Repository = "https://github.com/vivainio/wincred"
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/wincred"]
+artifacts = ["python/wincred/wincred.exe"]
